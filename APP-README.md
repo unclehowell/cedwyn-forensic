@@ -4,7 +4,7 @@ This repository is the source of truth for the webapp served at `/forensic/` (sl
 
 ## What is here
 
-The directory contains 64 published institutional assessments and 30 further institutional records with correspondence but no completed assessment (94 entries total). The correspondence status snapshot was refreshed on 4 December 2026; the displayed 206-email and 20-status-change counters remain explicitly dated to 10 November 2026. Each assessed institution has its own page. Published assessments remain intact; later correspondence is recorded in dated “Since last assessment” sections and the activity journal.
+The directory contains 64 published institutional assessments and 33 further institutional records with correspondence but no completed assessment (97 entries total). The correspondence status snapshot was refreshed on 4 December 2026; the directory summary now uses the verified 4 December 2026 reconciliation date and no longer presents the 10 November email/status counters as current. Each assessed institution has its own page. Published assessments remain intact; later correspondence is recorded in dated “Since last assessment” sections and the activity journal.
 
 The directory provides full-text search, assessment-status and indicator filters, and sorting by priority, recent contact, next deadline, institution name or indicator. The directory is the single index; individual report pages hold the detailed assessment and source references.
 
@@ -20,4 +20,4 @@ The directory provides full-text search, assessment-status and indicator filters
 
 Edit this repository's `main` branch. Keep public changes evidence-attributed, neutral and explicit about limitations. Do not expose private correspondence or CRM identifiers.
 
-Version: 1.4.1. See `CHANGELOG.md`.
+Version: 1.4.2. See `CHANGELOG.md`.
