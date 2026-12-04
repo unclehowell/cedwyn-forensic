@@ -1501,6 +1501,36 @@
       "new_since_assessment": 1,
       "verdict": "Not yet assessed. Correspondence logged.",
       "liability_indicators_our_reading": "none"
+    },
+    {
+      "slug": "mid-and-west-wales-fire-and-rescue-service",
+      "name": "Mid and West Wales Fire and Rescue Service",
+      "kind": "record",
+      "version": "1.0.0",
+      "earlier_version": null,
+      "earlier_published": null,
+      "status": "No 1983 incident, investigation or retention/disposal records held",
+      "status_before": null,
+      "last_contact": "2026-11-20",
+      "next_date": null,
+      "new_since_assessment": 1,
+      "verdict": "Not yet assessed. Correspondence logged.",
+      "liability_indicators_our_reading": "none"
+    },
+    {
+      "slug": "ministry-of-housing-communities-and-local-government",
+      "name": "Ministry of Housing, Communities and Local Government",
+      "kind": "record",
+      "version": "1.0.0",
+      "earlier_version": null,
+      "earlier_published": null,
+      "status": "FOI2026/36556 invalid under s8(1)(c); narrower recorded-information request invited",
+      "status_before": null,
+      "last_contact": "2026-11-23",
+      "next_date": null,
+      "new_since_assessment": 1,
+      "verdict": "Not yet assessed. Correspondence logged.",
+      "liability_indicators_our_reading": "none"
     }
   ]
 }
