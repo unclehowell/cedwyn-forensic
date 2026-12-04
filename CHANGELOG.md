@@ -1,20 +1,22 @@
 # Changelog — Forensic Assessments (webapp 39 of 59)
 
-## [Unreleased] - 2026-12-04
+## [1.4.2] - 2026-12-04
 ### Updated
 - Refreshed 57 existing directory pages (42 assessed pages and 15 existing correspondence-only records) with dated correspondence updates, including Companies House, Western Ground Rents, Mountjoy, Glamorgan Archives, BP, Welsh Government, National Archives, Museum Wales, National Library of Wales, Cardiff Council, Vale of Glamorgan Council, South Wales Police, the Ministry of Justice, the Ministry of Defence, the ICO, NPCC, Cabinet Office, Arts Council England and related custodians.
 - Incorporated the 16 November Welsh Government ATISN 26-0075 response, the 26 November ATISN 26-0080 response, the 22 October Llandough Community Council minutes (signed 18 November), and the 20 November institutional status audit.
 - Corrected the Wales Office identity for the 26FOI 135 / 26FOI 158 correspondence, which was handled through the NIO FOI mailbox.
-- Refreshed the directory data and static index to 94 entries: 64 assessed and 30 correspondence-only / not yet assessed.
-- Added thirteen correspondence-only pages: British Geological Survey, The Postal Museum, The Victorian Society, Cardiff University, Health and Safety Executive, Historic Buildings & Places, Mid and West Wales Fire and Rescue Service, MHCLG, IHBC Wales, Diocese of Llandaff, CBA Wales, Collections Trust, and the National Federation of Demolition Contractors.
+- Refreshed the directory data and static index to 97 entries: 64 assessed and 33 correspondence-only / not yet assessed. Expired response deadlines were cleared; known future deadlines are retained.
+- Added sixteen correspondence-only pages, including British Geological Survey, The Postal Museum, The Victorian Society, Cardiff University, Health and Safety Executive, Historic Buildings & Places, Mid and West Wales Fire and Rescue Service, MHCLG, IHBC Wales, Diocese of Llandaff, CBA Wales, Collections Trust, the National Federation of Demolition Contractors, Network Rail, Lloyds Banking Group Archives and SEWBReC.
 
 ### Editorial controls
 - Dated updates distinguish received disclosures, outgoing requests, withdrawals, acknowledgements and unanswered matters. No adverse finding is inferred from silence or a withdrawn request.
 - Historical parcel and property identities remain qualified; the six Tir Gofal files are not treated as title evidence, and the two NLW film leader descriptions are not treated as proof that the cottage is Great House Farm.
-- The 206-email and 20-status-change counters remain explicitly dated to 10 November 2026; they have not been silently recalculated.
+- Removed the stale 206-email / 20-status-change counters (10 November snapshot) from the live index and replaced them with the 4 December reconciliation date.
 
-### Publication gate
-- This branch is a working refresh, not a publication. Before merge, each changed assessed page still needs its SemVer and central catalogue registration checked and incremented under the app's build protocol. Attachment artifacts not available for inspection are identified as such; no unverified catalogue IDs or download links have been invented.
+### Source and artifact limits
+- Attachment occurrences are listed only where filenames were confirmed by the email. Original bytes that the connected mailbox did not expose remain explicitly marked as not ingested/not reviewed; no contents, hashes or download links are invented.
+- The Cardiff University FOI26-489 acknowledgement contains an apparent deadline error (5 January 2026 for a request received 4 December 2026); the directory preserves the received date and flags the discrepancy rather than silently changing it.
+- The central evidence catalogue remains authoritative; derived `data/central.json` is not edited by hand.
 
 ## [1.4.1] - 2026-11-16
 ### Changed
