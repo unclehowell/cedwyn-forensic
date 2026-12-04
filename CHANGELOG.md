@@ -2,7 +2,7 @@
 
 ## [Unreleased] - 2026-12-04
 ### Updated
-- Refreshed 47 existing institution pages with dated correspondence updates, including Companies House, Western Ground Rents, Mountjoy, Glamorgan Archives, BP, Welsh Government, National Archives, Museum Wales, National Library of Wales, Cardiff Council, Vale of Glamorgan Council, South Wales Police, the Ministry of Justice, the Ministry of Defence, the ICO, NPCC, Cabinet Office, Arts Council England and related custodians.
+- Refreshed 54 existing institution pages with dated correspondence updates, including Companies House, Western Ground Rents, Mountjoy, Glamorgan Archives, BP, Welsh Government, National Archives, Museum Wales, National Library of Wales, Cardiff Council, Vale of Glamorgan Council, South Wales Police, the Ministry of Justice, the Ministry of Defence, the ICO, NPCC, Cabinet Office, Arts Council England and related custodians.
 - Incorporated the 16 November Welsh Government ATISN 26-0075 response, the 26 November ATISN 26-0080 response, the 22 October Llandough Community Council minutes (signed 18 November), and the 20 November institutional status audit.
 - Corrected the Wales Office identity for the 26FOI 135 / 26FOI 158 correspondence, which was handled through the NIO FOI mailbox.
 - Refreshed the directory data and static index to 94 entries: 64 assessed and 30 correspondence-only / not yet assessed.
