@@ -1471,6 +1471,36 @@
       "new_since_assessment": 1,
       "verdict": "Not yet assessed. Correspondence logged.",
       "liability_indicators_our_reading": "none"
+    },
+    {
+      "slug": "health-and-safety-executive",
+      "name": "Health and Safety Executive",
+      "kind": "record",
+      "version": "1.0.0",
+      "earlier_version": null,
+      "earlier_published": null,
+      "status": "Internal review requested; outcome pending",
+      "status_before": null,
+      "last_contact": "2026-11-12",
+      "next_date": null,
+      "new_since_assessment": 1,
+      "verdict": "Not yet assessed. Correspondence logged.",
+      "liability_indicators_our_reading": "none"
+    },
+    {
+      "slug": "historic-buildings-and-places",
+      "name": "Historic Buildings & Places",
+      "kind": "record",
+      "version": "1.0.0",
+      "earlier_version": null,
+      "earlier_published": null,
+      "status": "No record of involvement in the 1988 case",
+      "status_before": null,
+      "last_contact": "2026-11-12",
+      "next_date": null,
+      "new_since_assessment": 1,
+      "verdict": "Not yet assessed. Correspondence logged.",
+      "liability_indicators_our_reading": "none"
     }
   ]
 }
