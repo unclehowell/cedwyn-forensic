@@ -2,11 +2,11 @@
 
 ## [Unreleased] - 2026-12-04
 ### Updated
-- Refreshed 39 existing institution pages with dated correspondence updates, including Companies House, Western Ground Rents, Mountjoy, Glamorgan Archives, BP, Welsh Government, National Archives, Museum Wales, National Library of Wales, Cardiff Council, Vale of Glamorgan Council, South Wales Police, the Ministry of Justice, the Ministry of Defence, the ICO, and related custodians.
+- Refreshed 44 existing institution pages with dated correspondence updates, including Companies House, Western Ground Rents, Mountjoy, Glamorgan Archives, BP, Welsh Government, National Archives, Museum Wales, National Library of Wales, Cardiff Council, Vale of Glamorgan Council, South Wales Police, the Ministry of Justice, the Ministry of Defence, the ICO, and related custodians.
 - Incorporated the 16 November Welsh Government ATISN 26-0075 response, the 26 November ATISN 26-0080 response, the 22 October Llandough Community Council minutes (signed 18 November), and the 20 November institutional status audit.
 - Corrected the Wales Office identity for the 26FOI 135 / 26FOI 158 correspondence, which was handled through the NIO FOI mailbox.
-- Refreshed the directory data and static index to 87 entries: 64 assessed and 23 correspondence-only / not yet assessed.
-- Added six correspondence-only pages: British Geological Survey, The Postal Museum, The Victorian Society, Cardiff University, Health and Safety Executive, and Historic Buildings & Places.
+- Refreshed the directory data and static index to 89 entries: 64 assessed and 25 correspondence-only / not yet assessed.
+- Added eight correspondence-only pages: British Geological Survey, The Postal Museum, The Victorian Society, Cardiff University, Health and Safety Executive, Historic Buildings & Places, Mid and West Wales Fire and Rescue Service, and MHCLG.
 
 ### Editorial controls
 - Dated updates distinguish received disclosures, outgoing requests, withdrawals, acknowledgements and unanswered matters. No adverse finding is inferred from silence or a withdrawn request.
