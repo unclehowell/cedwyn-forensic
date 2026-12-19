@@ -1,0 +1,78 @@
+/* Forensic Assessments dashboard v1.5.0 — gauge/bar grid and record modal. */
+.fg-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:14px 0 4px}
+.fg-stat{display:flex;min-width:0;flex-direction:column;align-items:flex-start;gap:3px;padding:10px 12px;border:1px solid var(--fa-line);border-radius:12px;background:var(--fa-surface);color:var(--fa-ink);text-align:left;cursor:pointer;box-shadow:var(--fa-shadow);font:inherit;transition:transform .14s ease,border-color .14s ease}
+.fg-stat:hover{transform:translateY(-2px);border-color:var(--fa-accent)}
+.fg-stat:focus-visible{outline:3px solid var(--fa-accent);outline-offset:2px}
+.fg-stat-top{display:flex;align-items:center;gap:8px}
+.fg-stat b{font:750 clamp(1.35rem,2.6vw,1.8rem)/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.04em;color:var(--fa-accent-strong);font-variant-numeric:tabular-nums}
+.fg-label{font:600 11px/1.25 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--fa-muted)}
+.fg-ring{--p:50;flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:conic-gradient(var(--fa-accent) calc(var(--p) * 1%),var(--fa-surface-2) 0);display:grid;place-items:center}
+.fg-ring::after{content:"";width:22px;height:22px;border-radius:50%;background:var(--fa-surface)}
+.fg-mixbar{display:flex;width:100%;height:10px;border-radius:6px;overflow:hidden;background:var(--fa-surface-2)}
+.fg-mixbar i{display:block;height:100%}
+.fg-mixbar .m-none{background:var(--fa-good);width:72.8%}
+.fg-mixbar .m-some{background:var(--fa-caution);width:17.3%}
+.fg-mixbar .m-strong{background:var(--fa-alert);width:9.9%}
+.fg-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:9px;list-style:none;margin:10px 0 0;padding:0}
+.fg-cards>li{display:flex;min-width:0;margin:0}
+.fg-card{position:relative;display:flex;width:100%;min-height:92px;flex-direction:column;justify-content:space-between;gap:8px;padding:10px 11px 9px;border:1px solid var(--fa-line);border-radius:12px;background:var(--fa-surface);color:var(--fa-ink);text-decoration:none;box-shadow:var(--fa-shadow);transition:transform .14s ease,border-color .14s ease}
+.fg-card:hover{transform:translateY(-2px);border-color:var(--fa-accent)}
+.fg-card:focus-visible{outline:3px solid var(--fa-accent);outline-offset:2px}
+.fg-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em;font:700 12.5px/1.27 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+.fg-track{position:relative;display:block;height:9px;border-radius:6px;background:linear-gradient(90deg,var(--fa-good) 0 33.33%,var(--fa-caution) 33.33% 66.66%,var(--fa-alert) 66.66% 100%);opacity:.86}
+.fg-pin{position:absolute;top:-3px;bottom:-3px;width:5px;border-radius:3px;background:var(--fa-ink);box-shadow:0 0 0 2px var(--fa-surface)}
+.fg-card[data-reading="none"] .fg-pin{left:14%}
+.fg-card[data-reading="some"] .fg-pin{left:calc(50% - 2.5px)}
+.fg-card[data-reading="strong"] .fg-pin{left:calc(86% - 5px)}
+.fg-load{display:block;height:3px;margin-top:4px;border-radius:2px;background:var(--fa-surface-2);overflow:hidden}
+.fg-load::after{content:"";display:block;width:calc(var(--n,0) / 17 * 100%);height:100%;background:var(--fa-accent)}
+.fg-card[data-kind="record"]{border-style:dashed}
+.fg-card[data-kind="record"] .fg-track{opacity:.38}
+.fg-card[data-kind="record"] .fg-load{display:none}
+.fg-card[data-kind="record"] .fg-name::after{content:"";display:inline-block;width:6px;height:6px;margin-left:5px;border:1.5px solid var(--fa-caution);border-radius:50%;vertical-align:middle}
+html.fg-modal-open,html.fg-modal-open body{overflow:hidden}
+dialog.fg-modal{width:min(860px,94vw);max-width:94vw;max-height:90vh;margin:auto;padding:0;border:0;border-radius:15px;background:transparent;color:var(--fa-ink);overflow:visible}
+dialog.fg-modal::backdrop{background:rgba(18,15,10,.58)}
+.fg-modal-box{display:flex;max-height:88vh;flex-direction:column;overflow:hidden;border:1px solid var(--fa-line);border-radius:15px;background:var(--fa-surface);box-shadow:0 24px 64px rgba(0,0,0,.32)}
+.fg-modal-head{display:flex;align-items:flex-start;gap:12px;padding:14px 16px 11px;border-bottom:1px solid var(--fa-line);background:var(--fa-surface)}
+.fg-modal-titles{min-width:0;flex:1 1 auto}
+.fg-modal-head h2{margin:0;font:750 clamp(1.12rem,2.4vw,1.5rem)/1.18 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.02em;overflow-wrap:anywhere}
+.fg-modal-meta{margin:4px 0 0;color:var(--fa-muted);font:600 11.5px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.fg-close{flex:0 0 auto;width:36px;height:36px;border:1px solid var(--fa-line);border-radius:9px;background:var(--fa-surface-2);color:var(--fa-ink);font:700 20px/1 system-ui,sans-serif;cursor:pointer}
+.fg-close:hover{border-color:var(--fa-accent)}
+.fg-close:focus-visible{outline:3px solid var(--fa-accent);outline-offset:2px}
+.fg-modal-body{min-height:120px;padding:12px 17px 20px;overflow:auto;font:15px/1.55 Georgia,"Times New Roman",serif}
+.fg-modal-body .fa-parcel,.fg-modal-body .fa-crumb,.fg-modal-body footer.fa-foot{display:none}
+.fg-modal-body h2{font-size:1.16rem;margin:1em 0 .35em}
+.fg-modal-body h3{font-size:1.02rem;margin:.9em 0 .3em}
+.fg-modal-body h4{font-size:.95rem;margin:.8em 0 .25em}
+.fg-modal-body p{margin:.55em 0}
+.fg-modal-body ul,.fg-modal-body ol{margin:.5em 0;padding-left:1.25em}
+.fg-modal-body li{margin:.3em 0}
+.fg-modal-body .fa-sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0 12px}
+.fg-modal-body .fa-sum div{padding:7px 9px;border:1px solid var(--fa-line);border-radius:8px;background:var(--fa-surface-2)}
+.fg-modal-body .fa-sum dt{font:650 10.5px/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--fa-muted)}
+.fg-modal-body .fa-sum dd{margin:2px 0 0;font:13.5px/1.4 system-ui,sans-serif}
+.fg-modal-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;font:12.5px/1.4 system-ui,sans-serif}
+.fg-modal-body th,.fg-modal-body td{padding:5px 7px;border:1px solid var(--fa-line);text-align:left;vertical-align:top}
+.fg-modal-body .fa-scroll{overflow-x:auto;max-width:100%}
+.fg-modal-body .fa-tl{min-width:640px}
+.fg-modal-body .fa-reading{padding:7px 10px;border-left:3px solid var(--fa-accent);border-radius:3px;background:var(--fa-surface-2)}
+.fg-modal-body .fa-log{list-style:none;padding:0}
+.fg-modal-body .fa-log li{margin:0 0 7px;padding:7px 9px;border:1px solid var(--fa-line);border-radius:7px}
+.fg-modal-body .fa-log .m{display:flex;flex-wrap:wrap;gap:3px 9px;color:var(--fa-muted);font:12px/1.3 system-ui,sans-serif}
+.fg-modal-body .fa-carry div:has(>table){overflow-x:auto}
+.fg-modal-body .fa-case h3{font-size:1.03rem}
+.fg-modal-body .fa-liab{font-weight:700}
+.fg-modal-body .fa-dl dt{font-weight:650;margin-top:.5em}
+.fg-modal-body .fa-dl dd{margin:0 0 .2em}
+.fg-modal-body .fa-tag{display:inline-block;padding:0 .4em;border:1px solid var(--fa-line);border-radius:3px;font-size:.72rem;margin-left:.3em;white-space:nowrap}
+.fg-loading{margin:10px 0;color:var(--fa-muted);font:13px/1.4 system-ui,sans-serif}
+.fg-modal-foot{display:flex;flex-wrap:wrap;gap:8px;padding:10px 16px;border-top:1px solid var(--fa-line);background:var(--fa-surface-2);font:650 12px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif}
+.fg-modal-foot a{display:inline-flex;align-items:center;min-height:34px;padding:6px 11px;border:1px solid var(--fa-line);border-radius:999px;background:var(--fa-surface);color:var(--fa-link);text-decoration:none}
+.fg-modal-foot a:hover{border-color:var(--fa-accent)}
+.fg-modal-foot:empty{display:none}
+@media(max-width:900px){.fg-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.fg-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.fg-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.fg-card{min-height:88px;padding:9px 9px 8px}.fg-name{font-size:12px}dialog.fg-modal{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border-radius:0}.fg-modal-box{height:100%;max-height:100dvh;border-radius:0}.fg-modal-body{padding:10px 13px 20px}.fg-modal-body .fa-sum{grid-template-columns:1fr}}
+@media(max-width:360px){.fg-cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.fg-card,.fg-stat{transition:none!important}}
