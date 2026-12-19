@@ -1,5 +1,15 @@
 # Changelog — Forensic Assessments (webapp 39 of 59)
 
+## [1.5.0] - 2026-12-19
+### Changed
+- Rebuilt the /forensic/ index as a dashboard of compact bar/gauge cards: one per institutional record (64 published assessments and 17 correspondence-only entries), labelled with a short name and a visual meter only — the liability-indicator reading bar plus a thin activity bar for new correspondence since assessment.
+- Removed the open text: no explainer paragraphs, chips, search, filters or sort controls on the index. Five compact measure tiles carry the published snapshot (64 assessed, 206 new emails logged, 20 status changes, 17 not yet assessed, and the reading split 8 strong / 14 some / 59 none).
+- Selecting a card or measure opens a modal with the full record text: the assessment page content is fetched same-origin and shown with its summary (response status, last contact, next date, earlier version), dated sections, correspondence log, findings and source links. The modal closes on Esc, the close button or a backdrop click, and is deep-linkable by #slug.
+- Added fa-dashboard.css and fa-dashboard.js. Every record remains a normal link in the DOM (permalinks, catalogue FA link and activity-journal link in the modal footer) for accessibility and search; without JavaScript the cards navigate to the existing pages.
+### Preserved
+- All 64 assessment pages, 17 correspondence-only pages, data.json, catalogue IDs FA-0001–FA-0064, SemVer headers, the activity journal and the central catalogue records.
+- Shared header, day/night theme, parcel link and language dictionary.
+
 ## [1.4.1] - 2026-11-16
 ### Changed
 - Removed the duplicate 81-row priority table; the institution directory is now the single searchable, filterable and sortable list.
