@@ -1,0 +1,7 @@
+# Forensic Assessments — Cedwyn
+Canonical: https://bucklerfamily.estate/forensic/
+Mirror: https://unclehowell.github.io/cedwyn-forensic/
+64 institutional forensic assessments (FA-0001–FA-0064) and 17 correspondence-only records concerning Great House Farm / Tŷ Mawr.
+Directory data through 16 December 2026; reviewed 27 December 2026.
+Indicator labels are our reading, not formal findings. Suspected fraud/concealment is not a finding.
+Machine-readable slice: data/slice.json (full catalogue payloads, sha256 26e59febb24a82cb…).
