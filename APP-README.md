@@ -1,6 +1,6 @@
-# Forensic Assessments — webapp 39 of 59
+# Forensic Assessments — webapp 38 of 71
 
-This repository is the source of truth for the webapp served at `/forensic/` (slot 39 of 59). The retired `section/forensic` branch in `unclehowell/cedwyn` is not the editing source.
+This repository is the source of truth for the webapp served at `/forensic/` (slot 38 of 71). The retired `section/forensic` branch in `unclehowell/cedwyn` is not the editing source.
 
 ## What is here
 
@@ -11,7 +11,7 @@ The directory provides full-text search, assessment-status and indicator filters
 ## Cedwyn integration
 
 - The shared Cedwyn header supplies navigation, the day/night choice and the Garden City Cymru store banner. Do not add local duplicates.
-- The webapp remains **39 of 59**, between That Old Chestnut (38) and Mr Wolf (40).
+- The webapp remains **38 of 71**, between That Old Chestnut (37) and Mr Wolf (39).
 - The common agent footer and guestbook script provide the page change-history table and agent guestbook.
 - The build creates a compact, read-only SQLite slice at `/forensic/_db/` from the central catalogue. The central catalogue remains authoritative; this app does not maintain a second master evidence database.
 - Detail pages retain their assessment, correspondence and source references. Index edits do not rewrite those findings.
@@ -20,4 +20,4 @@ The directory provides full-text search, assessment-status and indicator filters
 
 Edit this repository's `main` branch. Keep public changes evidence-attributed, neutral and explicit about limitations. Do not expose private correspondence or CRM identifiers.
 
-Version: 1.5.0 (27 December 2026). Directory regenerated from data.json (through 16 December 2026); passed next-dates flagged; data/slice.json holds the federated catalogue slice (full FA payloads + hash, rebuilt by tools/build_slice.py after tools/sync_central.py); github.io mirror verified serving 27 December 2026. See FLYWHEEL.md. See `CHANGELOG.md`.
+Version: 1.6.0 (1 January 2027). Current webapp slot aligned to the live registry (38 of 71). The ICO assessment is served at `/forensic/information-commissioners-office/` because `/forensic/ico/` is redirected by the apex router to the separate `/ico/` complaints webapp; FA-0012 is unchanged. `fa.js` and Changelog links now work on the github.io mirror too. Directory data remains through 16 December 2026. See FLYWHEEL.md. See `CHANGELOG.md`.

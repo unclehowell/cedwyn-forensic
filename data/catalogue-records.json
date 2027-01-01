@@ -352,30 +352,30 @@
     {
       "id": "FA-0012",
       "kind": "forensic_assessment",
-      "slug": "ico",
+      "slug": "information-commissioners-office",
       "title": "Information Commissioner’s Office (ICO) — Forensic assessment report",
       "date_display": "1 November 2026",
       "date_sort": "2026-11-01",
       "status": "Published",
       "holder": "BucklerFamily.estate — Forensic Assessments",
       "summary": "As at 14 October 2026, the material reviewed does not establish wrongdoing by the ICO.",
-      "page": "/forensic/ico/",
+      "page": "/forensic/information-commissioners-office/",
       "public": true,
       "version": "1.1.0",
       "version_scheme": "SemVer 2.0.0",
       "source_repository": "unclehowell/cedwyn-forensic",
-      "source_path": "ico/index.html",
-      "public_url": "https://bucklerfamily.estate/forensic/ico/",
+      "source_path": "information-commissioners-office/index.html",
+      "public_url": "https://bucklerfamily.estate/forensic/information-commissioners-office/",
       "data": {
         "type": "Forensic assessment report",
         "label": "FORENSIC ASSESSMENT",
         "institution": "Information Commissioner’s Office (ICO)",
-        "institution_slug": "ico",
+        "institution_slug": "information-commissioners-office",
         "version": "1.1.0",
         "version_scheme": "SemVer 2.0.0",
         "source_repository": "unclehowell/cedwyn-forensic",
-        "source_path": "ico/index.html",
-        "public_url": "https://bucklerfamily.estate/forensic/ico/",
+        "source_path": "information-commissioners-office/index.html",
+        "public_url": "https://bucklerfamily.estate/forensic/information-commissioners-office/",
         "description": "Published institutional forensic assessment for Information Commissioner’s Office (ICO). The report distinguishes documented material, correspondence, interpretation and outstanding questions. Inclusion is not a finding of wrongdoing.",
         "publication_status": "Published"
       }
@@ -1993,5 +1993,5 @@
       }
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2027-01-01"
 }

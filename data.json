@@ -1,9 +1,9 @@
 {
   "schema": "cedwyn-forensic/1",
-  "version": "1.0.0",
-  "updated": "2026-11-13",
-  "slot": 39,
-  "of": 59,
+  "version": "1.6.0",
+  "updated": "2027-01-01",
+  "slot": 38,
+  "of": 71,
   "institutions": [
     {
       "slug": "vale-of-glamorgan-council",
@@ -204,7 +204,7 @@
       "catalogue_url": "https://bucklerfamily.estate/catalogue/?id=FA-0011"
     },
     {
-      "slug": "ico",
+      "slug": "information-commissioners-office",
       "name": "Information Commissioner’s Office (ICO)",
       "kind": "assessed",
       "version": "1.1.0",

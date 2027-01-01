@@ -1,4 +1,4 @@
-/* Forensic Assessments · Cedwyn webapp 39 of 59 · v1.1.0 */
+/* Forensic Assessments · Cedwyn webapp 38 of 71 · v1.1.0 */
 :root{color-scheme:light;--fa-bg:#f4f0e7;--fa-surface:#fffdf8;--fa-surface-2:#ebe5d8;--fa-ink:#25251f;--fa-muted:#67675d;--fa-line:#d9d2c3;--fa-accent:#805024;--fa-accent-strong:#573316;--fa-link:#704019;--fa-good:#356c48;--fa-caution:#94651d;--fa-alert:#a34137;--fa-shadow:0 12px 28px rgba(35,30,20,.055)}
 html[data-ghf-mode="day"]{color-scheme:light}
 html[data-ghf-mode="night"]{color-scheme:dark;--fa-bg:#101315;--fa-surface:#191f20;--fa-surface-2:#222a2b;--fa-ink:#edf0e9;--fa-muted:#aeb8b1;--fa-line:#374243;--fa-accent:#d6aa70;--fa-accent-strong:#f0c38b;--fa-link:#edc28c;--fa-good:#8fc99b;--fa-caution:#e2bb70;--fa-alert:#f09a8c;--fa-shadow:0 12px 28px rgba(0,0,0,.18)}
