@@ -1,0 +1,23 @@
+name: apply-slug-audit
+on:
+  push:
+    branches: [forensic/slug-fixes-2027-01-01]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: forensic/slug-fixes-2027-01-01
+          fetch-depth: 1
+      - name: Apply the forensic slug-audit fixes
+        run: python3 tools/_apply_slug_audit.py .
+      - name: Commit the fixes and remove the temporary workflow
+        run: |
+          git rm -q .github/workflows/apply-slug-audit.yml tools/_apply_slug_audit.py
+          git add -A
+          git -c user.name="Freebuff forensic audit" -c user.email="noreply@freebuff.com" commit -q -m "Forensic 1.6.0: fix ICO route, slot, mirror paths and stale metadata"
+          git push origin HEAD:forensic/slug-fixes-2027-01-01
