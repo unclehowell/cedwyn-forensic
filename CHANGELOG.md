@@ -9,6 +9,11 @@
 ### Changed
 - `data.json`: `version` 1.6.0, `updated` 2027-01-01, `slot` 38, `of` 71. `section.json`: `version` 1.6.0, `slot` 38, `of` 71. `data/catalogue-records.json` updated for the FA-0012 route; `data/slice.json` rebuilt; `data/central.json` key follows the slug.
 - `fa.js` and its script query string bumped to 1.6.0 so browsers fetch the fixed file.
+### Added
+- `agent.md`: the Forensic SOP (PR-only changes, pending PR updated not paralleled, Cloudflare preview gate before deploy, CHANGELOG/README/agent.md in the same PR, +0.0.1 after 1.6.0, 4-hour idle auto-merge, rollback, cross-repo blockers, Muse Chats API note).
+- `README.md`: short SOP note and pointer to `agent.md`.
+### Rollback
+- Revert this release's merge commit (or close PR #22 before merge) to restore the `ico` slug, slot 39 of 59, the old `fa.js` paths and version 1.5.0. Parent-site changes (apex 301, apex shared chrome, mirror scripts) are separate and not part of this repo revert.
 ### Preserved
 - Every assessment's text, findings, page versions and FA-0001–FA-0064 identifiers are unchanged. Indicator labels remain our reading, not findings.
 - Historical changelog entries are left as written.
