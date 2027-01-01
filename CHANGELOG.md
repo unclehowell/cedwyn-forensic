@@ -1,4 +1,17 @@
-# Changelog — Forensic Assessments (webapp 39 of 59)
+# Changelog — Forensic Assessments (webapp 38 of 71)
+
+## [1.6.0] - 2027-01-01
+### Fixed
+- **ICO page reachable on apex.** The assessment slug changes from `ico` to `information-commissioners-office` because the apex router sends `/forensic/ico/` (301) to the separate `/ico/` ICO complaints webapp. The FA-0012 catalogue ID, content and page version are unchanged; the journal page moves with it.
+- **Mirror works.** `fa.js` now detects both `/forensic/` and `/cedwyn-forensic/` bases, fetches `data.json` and journal pages relative to that base, and builds journal links on the same base. The catalogue link uses the absolute catalogue URL recorded in `data.json`, so it reaches the catalogue from the mirror too.
+- **Changelog link on both hosts.** Page links are now relative (`../CHANGELOG.md`, index `CHANGELOG.md`) instead of `/forensic/CHANGELOG.md`, which 404s on the github.io mirror.
+- **Webapp slot aligned to the live registry.** Current slot is **38 of 71** (previously static 39 of 59): the site registry now lists Forensic Assessments at 38 of 71, between That Old Chestnut (37) and Mr Wolf (39). The parcel-link widget (`data-parcel-slot`) and page/index footers now carry the same value.
+### Changed
+- `data.json`: `version` 1.6.0, `updated` 2027-01-01, `slot` 38, `of` 71. `section.json`: `version` 1.6.0, `slot` 38, `of` 71. `data/catalogue-records.json` updated for the FA-0012 route; `data/slice.json` rebuilt; `data/central.json` key follows the slug.
+- `fa.js` and its script query string bumped to 1.6.0 so browsers fetch the fixed file.
+### Preserved
+- Every assessment's text, findings, page versions and FA-0001–FA-0064 identifiers are unchanged. Indicator labels remain our reading, not findings.
+- Historical changelog entries are left as written.
 
 ## [1.5.0] - 2026-12-27
 ### Changed

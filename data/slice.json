@@ -3,11 +3,11 @@
  "webapp": "forensic",
  "canonical": "https://bucklerfamily.estate/forensic/",
  "mirror": "https://unclehowell.github.io/cedwyn-forensic/",
- "as_at": "2026-12-27",
+ "as_at": "2027-01-01",
  "data_through": "2026-12-16",
  "central_source": "https://cedwyn.bucklerfamily.estate/api/catalogue",
- "central_synced_utc": "2026-12-23T06:08:57Z",
- "central_records_matched": 806,
+ "central_synced_utc": "2026-12-31T06:35:44Z",
+ "central_records_matched": 807,
  "counts": {
   "institutions": 81,
   "assessed": 64,
@@ -17,7 +17,7 @@
   "status_changes": 22,
   "next_dates_passed_at_review": 15
  },
- "rebuild_note": "Full FA catalogue payloads plus the 81-institution directory are held here so the union of webapp slices can rebuild these central records. The 17 not-yet-assessed institutions have no FA record yet — listed, not invented.",
+ "rebuild_note": "Full FA catalogue payloads plus the institution directory; union of slices rebuilds these central records. Not-yet-assessed institutions have no FA record yet.",
  "institutions": [
   {
    "slug": "vale-of-glamorgan-council",
@@ -218,7 +218,7 @@
    "catalogue_url": "https://bucklerfamily.estate/catalogue/?id=FA-0011"
   },
   {
-   "slug": "ico",
+   "slug": "information-commissioners-office",
    "name": "Information Commissioner’s Office (ICO)",
    "kind": "assessed",
    "version": "1.1.0",
@@ -1772,30 +1772,30 @@
   {
    "id": "FA-0012",
    "kind": "forensic_assessment",
-   "slug": "ico",
+   "slug": "information-commissioners-office",
    "title": "Information Commissioner’s Office (ICO) — Forensic assessment report",
    "date_display": "1 November 2026",
    "date_sort": "2026-11-01",
    "status": "Published",
    "holder": "BucklerFamily.estate — Forensic Assessments",
    "summary": "As at 14 October 2026, the material reviewed does not establish wrongdoing by the ICO.",
-   "page": "/forensic/ico/",
+   "page": "/forensic/information-commissioners-office/",
    "public": true,
    "version": "1.1.0",
    "version_scheme": "SemVer 2.0.0",
    "source_repository": "unclehowell/cedwyn-forensic",
-   "source_path": "ico/index.html",
-   "public_url": "https://bucklerfamily.estate/forensic/ico/",
+   "source_path": "information-commissioners-office/index.html",
+   "public_url": "https://bucklerfamily.estate/forensic/information-commissioners-office/",
    "data": {
     "type": "Forensic assessment report",
     "label": "FORENSIC ASSESSMENT",
     "institution": "Information Commissioner’s Office (ICO)",
-    "institution_slug": "ico",
+    "institution_slug": "information-commissioners-office",
     "version": "1.1.0",
     "version_scheme": "SemVer 2.0.0",
     "source_repository": "unclehowell/cedwyn-forensic",
-    "source_path": "ico/index.html",
-    "public_url": "https://bucklerfamily.estate/forensic/ico/",
+    "source_path": "information-commissioners-office/index.html",
+    "public_url": "https://bucklerfamily.estate/forensic/information-commissioners-office/",
     "description": "Published institutional forensic assessment for Information Commissioner’s Office (ICO). The report distinguishes documented material, correspondence, interpretation and outstanding questions. Inclusion is not a finding of wrongdoing.",
     "publication_status": "Published"
    }
@@ -3432,5 +3432,5 @@
   "capital-law",
   "the-law-society"
  ],
- "sha256": "26e59febb24a82cbea323d09973889599b057cdf4b63959721a64cc3282d0bd6"
+ "sha256": "c9fb4aed0a967071bbde2ebf5354ab6b3448decbb5d22b51602d806f25398918"
 }

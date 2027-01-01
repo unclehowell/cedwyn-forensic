@@ -1,4 +1,4 @@
-/* Forensic Assessments v1.4.1 — directory controls, activity journal and catalogue identity. */
+/* Forensic Assessments v1.6.0 — directory controls, activity journal and catalogue identity. */
 (function () {
   "use strict";
   var input=document.getElementById("fa-q"),clear=document.getElementById("fa-clear"),select=document.getElementById("fa-sort");
@@ -66,15 +66,15 @@
   note(document.documentElement.getAttribute("lang"));
 })();
 
-/* Forensic Assessments v1.2.0 - activity journal: each institution page shows its journal section from /forensic/journal/. - Sion's Tab agent */
+/* Forensic Assessments v1.6.0 - activity journal: each institution page shows its journal section from <base>/journal/ on both /forensic/ and /cedwyn-forensic/. */
 (function(){"use strict";
-  var m=location.pathname.match(/^\/forensic\/([a-z0-9-]+)\/?$/),main=document.querySelector("main.faw");if(!main)return;
-  if(!m){if(/^\/forensic\/?$/.test(location.pathname)&&!document.getElementById("fj-link")){var p=document.createElement("p");p.id="fj-link";p.className="fa-reading";p.innerHTML='<a href="/forensic/journal/">Activity journal</a>: dated entries with links to the corresponding emails and saved page copies.';var h=main.querySelector("h1");if(h&&h.parentNode)h.parentNode.insertBefore(p,h.nextSibling);else main.insertBefore(p,main.firstChild);}return;}
-  var slug=m[1];if(slug==="journal")return;
-  var box=document.createElement("section");box.id="journal";box.innerHTML='<h2>Activity journal</h2><p class="fa-kicker"><a href="/forensic/journal/'+slug+'/">Open the full journal for this institution</a></p>';
+  var m=location.pathname.match(/^\/(forensic|cedwyn-forensic)\/([a-z0-9-]+)\/?$/),base=m?"/"+m[1]+"/":null,main=document.querySelector("main.faw");if(!main)return;
+  if(!m){var site=location.pathname.match(/^\/(forensic|cedwyn-forensic)\/?$/);if(site&&!document.getElementById("fj-link")){var sbase="/"+site[1]+"/";var p=document.createElement("p");p.id="fj-link";p.className="fa-reading";p.innerHTML='<a href="'+sbase+'journal/">Activity journal</a>: dated entries with links to the corresponding emails and saved page copies.';var h=main.querySelector("h1");if(h&&h.parentNode)h.parentNode.insertBefore(p,h.nextSibling);else main.insertBefore(p,main.firstChild);}return;}
+  var slug=m[2];if(slug==="journal")return;
+  var box=document.createElement("section");box.id="journal";box.innerHTML='<h2>Activity journal</h2><p class="fa-kicker"><a href="'+base+'journal/'+slug+'/">Open the full journal for this institution</a></p>';
   var since=document.getElementById("since"),tgt=since?(since.closest&&since.closest(".cwl-s"))||since:null;box.className="fj-box";if(tgt&&tgt.parentNode)tgt.parentNode.insertBefore(box,tgt);else main.appendChild(box);
   if(!window.fetch||!window.DOMParser)return;
-  fetch("/forensic/journal/"+slug+"/",{credentials:"same-origin"}).then(function(r){return r.ok?r.text():"";}).then(function(t){
+  fetch(base+"journal/"+slug+"/",{credentials:"same-origin"}).then(function(r){return r.ok?r.text():"";}).then(function(t){
     if(!t)return;var d=new DOMParser().parseFromString(t,"text/html"),s=d.getElementById("j-"+slug);if(!s)return;
     var h=s.querySelector("h2");if(h)h.parentNode.removeChild(h);
     var st=d.querySelector("head style");if(st&&!document.getElementById("fj-css")){var c=document.createElement("style");c.id="fj-css";c.textContent=st.textContent;document.head.appendChild(c);}
@@ -83,19 +83,20 @@
 })();
 
 
-/* Forensic Assessments v1.4.0 — publish the permanent catalogue identity and SemVer on each assessed institution page. */
+/* Forensic Assessments v1.6.0 — publish the permanent catalogue identity and SemVer on each assessed institution page, on both /forensic/ and /cedwyn-forensic/. */
 (function () {
   "use strict";
-  var match = location.pathname.match(/^\/forensic\/([a-z0-9-]+)\/?$/);
-  if (!match || match[1] === "journal") return;
+  var match = location.pathname.match(/^\/(forensic|cedwyn-forensic)\/([a-z0-9-]+)\/?$/);
+  if (!match || match[2] === "journal") return;
+  var base = "/" + match[1] + "/";
   var main = document.querySelector("main.faw");
   var kicker = main && main.querySelector(".fa-kicker");
   if (!kicker || document.getElementById("fa-catalogue-ref")) return;
-  fetch("/forensic/data.json", { credentials: "same-origin", cache: "no-cache" })
+  fetch(base + "data.json", { credentials: "same-origin", cache: "no-cache" })
     .then(function (response) { if (!response.ok) throw new Error("Directory unavailable"); return response.json(); })
     .then(function (directory) {
       var record = (directory.institutions || []).filter(function (item) {
-        return item.slug === match[1] && item.kind === "assessed";
+        return item.slug === match[2] && item.kind === "assessed";
       })[0];
       if (!record || !record.catalogue_id || !record.version) return;
       var line = document.createElement("p");
@@ -105,7 +106,7 @@
       label.textContent = "Catalogue record: ";
       line.appendChild(label);
       var link = document.createElement("a");
-      link.href = "/catalogue/?id=" + encodeURIComponent(record.catalogue_id);
+      link.href = record.catalogue_url || ("https://bucklerfamily.estate/catalogue/?id=" + encodeURIComponent(record.catalogue_id));
       link.textContent = record.catalogue_id;
       line.appendChild(link);
       line.appendChild(document.createTextNode(" · Semantic version "));
